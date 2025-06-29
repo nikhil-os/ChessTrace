@@ -114,17 +114,12 @@
 - 🤖 AI-powered Coaching Suggestions
 - 🏟️ Tournament Mode with Arbiter View
 
-## 👨‍💻 Authors
+## 👨‍💻 Author
 
-- **Anuj Jain** - `0108IO221009`
-- **Akshat Jain** - `0108IO221003`
-- **Sanidhya Sahu** - `0108IO221053`
-
-Under guidance of **Prof. Abhishek Mathur**  
-Samrat Ashok Technological Institute, Vidisha (M.P.)
+- **Nikhil Sahu** - `0108EC221034`
 
 ## 📝 License
 
-This repository is open-source for **educational and research purposes only**. For commercial use, please contact the authors.
+This repository is open-source for **educational and research purposes only**. For commercial use, please contact the author.
 
 > “Bringing smart play to every player—affordable, accurate, and accessible.” 🧠♟️
